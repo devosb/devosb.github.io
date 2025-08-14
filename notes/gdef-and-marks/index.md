@@ -88,6 +88,6 @@ HarfBuzz | DirectWrite | CoreText
 ---------|-------------|---------
 ![](order/hb.png) | ![](order/dw.png) | ![](order/ct.png)
 
-The version of HarfBuzz used to generate the OpenType textual shaping output (such as `u1008.sml: (512, 45)`) in the comparisons with Graphite is a couple of [commits newer](https://github.com/harfbuzz/harfbuzz/commit/3b4336ba70978e97c8a8697ddaed7aa59023d7e4) than 11.3.3. Testing done on 6-7 Aug 2025.
+The version of HarfBuzz used to generate the OpenType textual shaping output (such as `u1008.sml: (512, 45)`) in the comparisons with Graphite is 11.3.3. Testing done on 6-7 Aug 2025.
 
-Created 7 Aug 2025
+Created 7 Aug 2025, updated 14 Aug 2025
